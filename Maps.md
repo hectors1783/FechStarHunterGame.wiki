@@ -1,0 +1,1 @@
+There is one basic map in the game. it is a maze.
