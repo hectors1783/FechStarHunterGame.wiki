@@ -1,0 +1,1 @@
+You may have seen the news tab in the lobby, but it is not working yet. It is still under development. It will likely be working in a future pre release.
