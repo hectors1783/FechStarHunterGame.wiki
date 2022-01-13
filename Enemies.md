@@ -1,0 +1,1 @@
+There are a few enemies in the game, they are both beetles. the game ends if you touch them, so watch out!
